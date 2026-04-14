@@ -773,7 +773,7 @@ while True:
         choice = input('\033[33m请选择:\033[0m')
         if choice == '0':
             print("退出")
-            break
+            continue
         elif choice == '1':
             sub = input('[*]请输入扫描的域名: ')
             clean_sub = sub.replace("http://", "").replace("https://", "").replace(":", "_").replace("/", "_")
